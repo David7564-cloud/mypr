@@ -1,5 +1,6 @@
 import { expect, test } from '@playwright/test';
 import { hashUrl, readRegistry } from './helpers';
+import profile from '../../shared/content/profile.json';
 
 test('fixture 는 production 게이트를 따른다(gamma 제외)', () => {
   const ids = readRegistry().entries.filter((e) => e.id.startsWith('fixture-')).map((e) => e.id);
@@ -10,7 +11,9 @@ test('홈 대표 프로젝트는 profile.featured 3개', async ({ page }) => {
   await page.goto(hashUrl('/'));
   const cards = page.locator('[data-testid=featured] [data-testid=project-card]');
   await expect(cards).toHaveCount(3);
-  await expect(cards.nth(0)).toHaveAttribute('data-id', 'agent-office');
+  for (const [index, id] of profile.featured.entries()) {
+    await expect(cards.nth(index)).toHaveAttribute('data-id', id);
+  }
   await expect(page.locator('[data-testid=project-card][data-id=fixture-gamma]')).toHaveCount(0);
 });
 

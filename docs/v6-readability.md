@@ -4,4 +4,4 @@
 - Bilingual summaries for all eight project cards; existing manifest details and demos preserved.
 - Existing palette, Paperlogy font files, theme tokens and screenshots unchanged.
 - Korean editorial review: profile, portfolio-facing labels and summaries; demo operation strings and full technical specifications preserved for regression safety.
-- Private denylist is outside the public repository. The release workflow runs all public unit and E2E checks except the private-list-dependent DOM test if the list is unavailable; do not represent that check as passed.
+- Private denylist remains outside the public repository. Configure the repository Actions secret `PORTFOLIO_DENYLIST` with the reviewed UTF-8 list. The workflow writes it only to a temporary runner file and removes it after testing. If missing, public regression tests run, but deployment is blocked. Full private-list-dependent checks remain mandatory for release.
