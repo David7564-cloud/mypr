@@ -62,7 +62,7 @@ for(const lang of ['ko','en']){
  const path='shared/i18n/'+lang+'.json';const d=JSON.parse(read(path));
  d.career.selfReported=lang==='ko'?'본인 제공 경력입니다. 근무 기업명은 공개 요청에 따라 표기하며 실제 고객 정보와 내부 자료는 공개하지 않습니다.':'Self-reported career history. Employer names are included at the owner’s request; customer information and internal records are not disclosed.';
  d.impact.notMeasured=lang==='ko'?'공개 재구현의 실제 사업 효과는 측정하지 않았습니다. 위의 업무 수치는 본인 제공 원본 업무 성과입니다.':'Business results of the public rebuilds have not been measured. The figures above are self-reported workplace outcomes.';
- d.detail.impactNotMeasured=lang==='ko'?'공개용 재구현 자체의 실제 사업 효과는 측정하지 않았습니다. 업무 성과와 데모 검증을 구분합니다.':'Actual business impact of the public rebuild has not been measured. Workplace outcomes and demo verification are separate.';
+ d.detail.impactNotMeasured=lang==='ko'?'공개용 재구현 자체의 실제 사업 효과는 미측정입니다. 업무 성과와 데모 검증을 구분합니다.':'Actual business impact of the public rebuild has not been measured. Workplace outcomes and demo verification are separate.';
  write(path,JSON.stringify(d,null,2)+'\n');
 }
 patch('tests/unit/ui/home.test.tsx','사업 현장의 문제를 발견하고 AI와 기술로 해결합니다.','사업을 이해하고, AI로 업무를 혁신합니다.');
@@ -75,3 +75,7 @@ patch('tests/unit/ui/career.test.tsx','/회사명은 공개하지 않습니다/'
 patch('tests/e2e/navigation.spec.ts','사업 현장의 문제를 발견하고 AI와 기술로 해결합니다.','사업을 이해하고, AI로 업무를 혁신합니다.');
 patch('tests/e2e/navigation.spec.ts',"getByRole('listitem')).toHaveCount(3)","getByRole('listitem')).toHaveCount(5)");
 write('docs/v5-integration.md','# V5 integration\n\nOriginal public source: PR commit 5af4a5587a51dcb613841a86398319779bfa65f8. Design tokens, fonts, demo implementations and screenshots are preserved unchanged.\n\nCareer history and workplace outcome figures are self-reported; public demo verification is separate. 100% report generation has no supplied measurement period or denominator. No partner lead count or post-improvement duration was supplied. Beta program and logistics remain career history, not measured outcomes.\n');
+
+// V5 metadata assertions: keep test coverage, update only expected version and date.
+patch('tests/unit/ui/about.test.tsx', '2\\.0\\.0', '5\\.0\\.0');
+patch('tests/unit/ui/about.test.tsx', '2026-12-01', '2026-12-03');
