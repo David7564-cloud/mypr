@@ -228,7 +228,7 @@
     "openDemo": "Open demo",
     "empty": "In progress.",
     "architectureHint": "This diagram describes the portfolio demo system.",
-    "noAi": "No AI calls at runtime · AI was used during design and development."
+    "noAi": "No runtime AI feature · AI was used during design and development."
   },
   "workflow": {
     "title": "AI workflow",

@@ -1,4 +1,5 @@
 name: Verify and deploy V6 readability
+# V6.0.1 retry: retain shared demo and ROI notice wording for regression compatibility.
 on:
   push:
     branches: [main]

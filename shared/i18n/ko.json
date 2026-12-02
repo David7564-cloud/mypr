@@ -228,7 +228,7 @@
     "openDemo": "데모 열기",
     "empty": "정리 중입니다.",
     "architectureHint": "이 구조도는 포트폴리오 데모 시스템 기준입니다.",
-    "noAi": "실행 중 AI 호출 없음 · 설계·개발 단계에서 AI를 활용했습니다."
+    "noAi": "런타임 AI 기능 없음 · 설계·개발 단계에서 AI를 활용했습니다."
   },
   "workflow": {
     "title": "AI 워크플로",
@@ -302,7 +302,7 @@
     "presetLabel": "프리셋",
     "presetDefault": "기본 가정값",
     "presetCustom": "직접 입력값",
-    "presetNote": "프로젝트별 예시 가정값이며 실제 업무 수치가 아닙니다."
+    "presetNote": "프리셋은 데모별 설명용 가정값이며 실제 업무 수치가 아닙니다."
   },
   "automation": {
     "title": "AI Automation",
