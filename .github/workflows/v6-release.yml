@@ -30,8 +30,12 @@ jobs:
         run: git diff --exit-code ae515151a70af2245ed0f247b705e8af78967399 HEAD -- shared/design-system projects screenshots
       - run: npm run build
       - run: npm test
+      - name: Check browser test discovery
+        run: npx playwright test --list
       - run: npx playwright install --with-deps chromium
-      - name: Browser regression and private security tests
+      - name: Public browser regression tests
+        run: npm run test:e2e -- --grep-invert '금칙어'
+      - name: Required private security tests (release gate)
         env:
           PORTFOLIO_DENYLIST_SECRET: ${{ secrets.PORTFOLIO_DENYLIST }}
           DAVID_PORTFOLIO_DENYLIST: ${{ runner.temp }}/portfolio-denylist.txt
@@ -39,17 +43,16 @@ jobs:
           set -euo pipefail
           umask 077
           trap 'rm -f "$DAVID_PORTFOLIO_DENYLIST"' EXIT
-          if [ -n "$PORTFOLIO_DENYLIST_SECRET" ]; then
-            printf '%s\n' "$PORTFOLIO_DENYLIST_SECRET" > "$DAVID_PORTFOLIO_DENYLIST"
-            unset PORTFOLIO_DENYLIST_SECRET
-            npm run test:e2e
-          else
-            unset PORTFOLIO_DENYLIST_SECRET
-            echo "::warning::Private denylist not configured. Running public regression tests only; private security checks are not passed."
-            npm run test:e2e -- --grep-invert '금칙어'
-            echo "::error::Deployment blocked: configure the PORTFOLIO_DENYLIST repository secret and rerun. Private security tests must pass before deployment."
+          if [ -z "$PORTFOLIO_DENYLIST_SECRET" ]; then
+            echo "::error::Deployment blocked: PORTFOLIO_DENYLIST repository secret is missing. Public regression results do not constitute private security approval."
+            printf '%s\n' '### Release blocked: missing private denylist' 'Configure the repository Actions secret PORTFOLIO_DENYLIST with an approved non-empty UTF-8 list, then rerun this workflow.' >> "$GITHUB_STEP_SUMMARY"
             exit 1
           fi
+          printf '%s\n' "$PORTFOLIO_DENYLIST_SECRET" > "$DAVID_PORTFOLIO_DENYLIST"
+          unset PORTFOLIO_DENYLIST_SECRET
+          npx tsx -e 'import { loadDenylist } from "./security/scanner/denylist"; if (!loadDenylist()) throw new Error("Private denylist not available");'
+          npm test
+          npm run test:e2e -- --grep '금칙어'
       - run: npm run build
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

@@ -1,6 +1,9 @@
 import { expect, test } from '@playwright/test';
 import { hashUrl, readRegistry } from './helpers';
-import profile from '../../shared/content/profile.json';
+import { readFileSync } from 'node:fs';
+
+// Playwright runs in native Node ESM; read JSON as data, as readRegistry does.
+const profile = JSON.parse(readFileSync(new URL('../../shared/content/profile.json', import.meta.url), 'utf8')) as { featured: string[] };
 
 test('fixture 는 production 게이트를 따른다(gamma 제외)', () => {
   const ids = readRegistry().entries.filter((e) => e.id.startsWith('fixture-')).map((e) => e.id);
