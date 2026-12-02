@@ -16,7 +16,7 @@
   },
   "aiTech": {
     "title": "AI & Technology",
-    "subtitle": "AI 활용 방식, 기술, 시스템 구조, 품질·보안 검증을 프로젝트 근거와 함께 보여 줍니다.",
+    "subtitle": "AI 활용 방식, 시스템 구조와 품질·보안 검증 결과를 프로젝트별로 소개합니다.",
     "tabsLabel": "AI & Technology 하위 메뉴",
     "tabs": {
       "automation": "AI Automation",
@@ -39,14 +39,14 @@
       "colUnit": "단위",
       "colE2e": "E2E",
       "colUpdated": "기록일",
-      "note": "테스트 수는 manifest 에 기록한 값이며 사업 성과 지표가 아닙니다."
+      "note": "테스트 건수는 프로젝트 명세에 기록된 값이며 사업 성과 지표가 아닙니다."
     }
   },
   "impact": {
     "title": "Business Impact",
-    "subtitle": "프로젝트별 근거의 종류와 ROI 가정 계산을 구분해 보여 줍니다.",
+    "subtitle": "실제 업무 성과, 데모 검증 결과, 가정에 따른 예상 효과를 구분해 소개합니다.",
     "summaryTitle": "성과 근거 요약",
-    "notMeasured": "공개 재구현의 실제 사업 효과는 측정하지 않았습니다. 위의 업무 수치는 본인 제공 원본 업무 성과입니다.",
+    "notMeasured": "공개 데모의 사업 효과는 별도로 측정하지 않았습니다. 위 업무 성과는 본인이 제공한 수치입니다.",
     "evidenceTitle": "근거 분류",
     "tableCaption": "프로젝트별 구현 상태와 근거"
   },
@@ -71,18 +71,18 @@
     "competencies": "핵심 역량",
     "featured": "대표 프로젝트",
     "allProjects": "전체 프로젝트 보기",
-    "impactTitle": "성과 근거 요약",
-    "impactNote": "사업 성과 수치는 측정하지 않았습니다. 아래는 프로젝트별 근거의 종류입니다.",
+    "impactTitle": "성과 및 검증 근거",
+    "impactNote": "실제 업무 성과와 공개 데모의 검증 결과를 구분해 소개합니다.",
     "impactLink": "Business Impact 보기",
     "aiTitle": "AI 활용·검증 원칙",
     "aiLink": "AI & Technology 보기",
-    "contactTitle": "연락",
-    "contactText": "GitHub 프로필에서 공개 저장소를 볼 수 있습니다.",
+    "contactTitle": "연락처",
+    "contactText": "GitHub에서 공개 프로젝트와 소스코드를 확인할 수 있습니다.",
     "contactLink": "About & Contact"
   },
   "career": {
     "title": "Career",
-    "selfReported": "본인 제공 경력입니다. 근무 기업명은 공개 요청에 따라 표기하며 실제 고객 정보와 내부 자료는 공개하지 않습니다.",
+    "selfReported": "근무 기업명은 공개 요청에 따라 표기하며, 경력은 본인 제공 정보입니다. 실제 고객 정보와 내부 자료는 공개하지 않습니다.",
     "rebuildNotice": "공개 프로젝트는 실제 업무 도구를 합성 데이터로 독립 재구현한 것입니다. 재구현 코드와 테스트는 AI 코딩 에이전트가 작성했고, 요구사항, 설계 결정, 결과 확인과 공개 승인은 본인이 했습니다.",
     "relatedFor": "{career} 관련 프로젝트",
     "sections": {
@@ -100,7 +100,7 @@
   },
   "projects": {
     "title": "Projects",
-    "subtitle": "데모와 사례를 업무 영역·유형·기술로 찾아보세요.",
+    "subtitle": "업무 영역, 프로젝트 유형, 기술별로 데모와 사례를 살펴볼 수 있습니다.",
     "searchPlaceholder": "프로젝트·기술 검색",
     "searchLabel": "검색",
     "resultCount": "{count}개 프로젝트",
@@ -130,12 +130,12 @@
     "ai": {
       "mock-llm": "AI 시뮬레이션(MockLLM)",
       "rule-based": "규칙 기반",
-      "none": "런타임 AI 없음",
+      "none": "실행 중 AI 호출 없음",
       "real-llm": "실제 LLM"
     },
     "usage": {
-      "self-reported": "원본 실무 사용 · 본인 진술(근거 비공개)",
-      "sample-only": "원본은 샘플 검증만",
+      "self-reported": "실제 업무 적용 · 본인 제공 정보(근거 비공개)",
+      "sample-only": "샘플 검증 · 운영 미적용",
       "not-used": "원본 운영 사용 없음",
       "unknown": "원본 운영 여부 미확인"
     },
@@ -157,7 +157,7 @@
     }
   },
   "card": {
-    "problem": "문제",
+    "problem": "해결한 문제",
     "features": "핵심 기능",
     "role": "내 역할",
     "screenAlt": "{title} 데모 화면"
@@ -214,7 +214,7 @@
     "before": "이전",
     "after": "이후",
     "aiUsageTitle": "AI 활용 구분",
-    "impactNotMeasured": "공개용 재구현 자체의 실제 사업 효과는 미측정입니다. 업무 성과와 데모 검증을 구분합니다.",
+    "impactNotMeasured": "공개 데모의 사업 효과는 미측정 상태입니다. 실제 업무 성과와 데모 검증 결과는 별개입니다.",
     "impactLink": "Business Impact 보기",
     "qualityGate": "공개 전 보안 검사(금칙어·시크릿·연락처·외부 URL)를 통과한 항목만 공개합니다.",
     "aiOrigin": {
@@ -228,7 +228,7 @@
     "openDemo": "데모 열기",
     "empty": "정리 중입니다.",
     "architectureHint": "이 구조도는 포트폴리오 데모 시스템 기준입니다.",
-    "noAi": "런타임 AI 기능 없음 · 설계·개발 단계에서 AI를 활용했습니다."
+    "noAi": "실행 중 AI 호출 없음 · 설계·개발 단계에서 AI를 활용했습니다."
   },
   "workflow": {
     "title": "AI 워크플로",
@@ -294,7 +294,7 @@
       "yearlyCost": "연 예상 비용 절감액",
       "monthlyAutomated": "월 자동화 처리 건수"
     },
-    "slower": "자동화 후 처리 시간이 더 길어 절감 수치가 음수입니다.",
+    "slower": "자동화 후 처리 시간이 더 길어 예상 절감 효과가 음수로 표시됩니다.",
     "hours": "{value}시간",
     "won": "{value}원",
     "count": "{value}건",
@@ -302,11 +302,11 @@
     "presetLabel": "프리셋",
     "presetDefault": "기본 가정값",
     "presetCustom": "직접 입력값",
-    "presetNote": "프리셋은 데모별 설명용 가정값이며 실제 업무 수치가 아닙니다."
+    "presetNote": "프로젝트별 예시 가정값이며 실제 업무 수치가 아닙니다."
   },
   "automation": {
     "title": "AI Automation",
-    "subtitle": "각 역량이 어느 프로젝트에서 실제로 구현되었는지 보여줍니다. 구현되지 않은 칸은 비워 둡니다.",
+    "subtitle": "프로젝트별 구현 역량을 확인할 수 있습니다. 구현하지 않은 항목은 비워 두었습니다.",
     "matrixCaption": "역량 × 프로젝트 매트릭스",
     "capability": "역량",
     "evidence": "구현됨 · {project} · {capability} 근거 보기",
@@ -348,7 +348,7 @@
   },
   "cases": {
     "title": "Case Studies",
-    "subtitle": "데모별 상세 사례와 데모 없이 소개하는 사례입니다.",
+    "subtitle": "실행 가능한 데모와 별도로 설계 및 업무 개선 사례를 소개합니다.",
     "empty": "등록된 사례가 없습니다.",
     "withDemo": "데모 포함 사례",
     "cardOnly": "사례 카드"

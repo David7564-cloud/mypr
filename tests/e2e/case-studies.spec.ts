@@ -27,7 +27,7 @@ test('사례 상세: 15개 섹션, 데모·테스트 대신 사례 안내', asyn
   await expect(page.getByText('사례 카드는 데모가 없어 테스트 결과를 기록하지 않습니다.')).toBeVisible();
   await expect(page.locator('#features').getByText('시뮬레이션', { exact: true })).toHaveCount(0);
   // 설계 단계 사례는 런타임 AI 가 없다고 표시한다(aiUsage 빈 배열 → detail.noAi 문구).
-  await expect(page.locator('#solution').getByText('런타임 AI 기능 없음', { exact: false })).toBeVisible();
+  await expect(page.locator('#solution').getByText('실행 중 AI 호출 없음', { exact: false })).toBeVisible();
   expect(errors).toEqual([]);
 });
 

@@ -1,5 +1,5 @@
 {
-  "version": "5.0.0",
+  "version": "6.0.0",
   "updated": "2026-12-03",
   "identity": {
     "nameEn": "David",
@@ -12,7 +12,7 @@
       "en": "I understand business and improve how work gets done with AI."
     },
     "summary": {
-      "ko": "19년 이상의 영업·유통·커머스·게임 플랫폼 사업 경험을 바탕으로 현업 문제를 정의하고 AI 기반 업무 개선을 기획·구현·검증합니다.",
+      "ko": "19년 이상 영업·유통·커머스·게임 플랫폼 사업을 경험했습니다. 현재 원스토어에서 현업의 비효율을 분석하고 AI 기반 업무 도구를 기획·구현·검증합니다.",
       "en": "With over 19 years in sales, distribution, commerce and game platforms, I define business problems and plan, build and validate AI-assisted work improvements."
     }
   },
@@ -32,7 +32,7 @@
       },
       "items": [
         {
-          "ko": "소싱 업무를 목록으로 정리하고 자동화 과제를 발굴",
+          "ko": "소싱 업무 분석 및 자동화 과제 발굴",
           "en": "Mapped sourcing work into a task list and identified automation candidates"
         },
         {
@@ -40,11 +40,11 @@
           "en": "Defined requirements for automation tasks"
         },
         {
-          "ko": "AI 코딩 에이전트로 대시보드·자동화 도구를 구현하고 테스트로 검증",
+          "ko": "AI 코딩 에이전트를 활용한 대시보드·자동화 도구 구현 및 검증",
           "en": "Built dashboards and automation tools with AI coding agents and verified them with tests"
         },
         {
-          "ko": "팀 내 AI 활용 사례 공유와 확산",
+          "ko": "팀 내 AI 활용 사례 공유",
           "en": "Shared and spread AI use cases within the team"
         },
         {
@@ -73,7 +73,7 @@
         "en": "ONE store · Game business"
       },
       "headline": {
-        "ko": "게임 소싱·파트너·출시 지원",
+        "ko": "게임 소싱·파트너십·출시 지원",
         "en": "Game sourcing, partners and launch support"
       },
       "items": [
@@ -94,7 +94,7 @@
           "en": "Ran a partner award program"
         },
         {
-          "ko": "해외 마켓 리서치와 점유율 관리",
+          "ko": "해외 시장 조사 및 점유율 관리",
           "en": "Overseas market research and market-share tracking"
         },
         {
@@ -129,11 +129,11 @@
           "en": "Direct-purchase product sourcing and inventory management"
         },
         {
-          "ko": "결제수단·상품유형별 거래액 정산 데이터 관리",
+          "ko": "결제수단·상품 유형별 거래액 및 정산 데이터 관리",
           "en": "Settlement data on transaction value by payment method and product type"
         },
         {
-          "ko": "VOC·AS 처리",
+          "ko": "고객 의견(VOC) 및 사후 서비스(AS) 처리",
           "en": "Customer feedback (VOC) and after-sales handling"
         },
         {
@@ -216,8 +216,8 @@
         "en": "Business problem definition"
       },
       "desc": {
-        "ko": "현장 업무에서 반복·누락·지연이 생기는 지점을 찾아 해결할 문제로 정의합니다.",
-        "en": "I find where work repeats, slips or stalls and frame it as a problem to solve."
+        "ko": "반복 업무와 정보 누락의 원인을 파악하고 개선 과제를 도출합니다.",
+        "en": "Identify the causes of repetitive work and missing information, then define improvement opportunities."
       },
       "projects": [
         "partner-outreach",
@@ -231,8 +231,8 @@
         "en": "Process redesign"
       },
       "desc": {
-        "ko": "수작업 단계를 수집, 검증, 승인, 기록 흐름으로 다시 설계합니다.",
-        "en": "I rebuild manual steps into a collect, validate, approve and record flow."
+        "ko": "수작업을 수집·검증·승인·기록의 흐름으로 재구성합니다.",
+        "en": "Reorganize manual work into collection, validation, approval and recording."
       },
       "projects": [
         "launch-calendar",
@@ -247,8 +247,8 @@
         "en": "Data analysis"
       },
       "desc": {
-        "ko": "거래액·랭킹 데이터의 지표와 비교 기준을 먼저 고정하고 분석합니다.",
-        "en": "I fix metrics and comparison baselines for revenue and ranking data before analyzing."
+        "ko": "매출과 시장 데이터의 지표와 비교 기준을 정해 사업 판단을 지원합니다.",
+        "en": "Define metrics and comparison criteria for revenue and market data to support business decisions."
       },
       "projects": [
         "revenue-analytics",
@@ -258,12 +258,12 @@
     {
       "id": "ai-verification",
       "title": {
-        "ko": "AI 에이전트 활용과 검증",
-        "en": "Using and verifying AI agents"
+        "ko": "AI 활용 및 검증",
+        "en": "AI use and verification"
       },
       "desc": {
-        "ko": "AI 에 맡길 단계와 사람이 승인할 단계를 나누고 결과를 테스트로 확인합니다.",
-        "en": "I split steps between AI and human approval and check results with tests."
+        "ko": "AI와 사람의 역할을 구분하고 테스트로 구현 결과를 확인합니다.",
+        "en": "Separate AI and human responsibilities and verify implementation results through testing."
       },
       "projects": [
         "agent-office",
@@ -286,21 +286,21 @@
       "en": "AI steps in the public demos are rule-based simulations and are labelled on screen."
     },
     {
-      "ko": "실행해서 확인한 결과만 완료로 봅니다.",
+      "ko": "직접 실행해 결과를 확인한 후 작업을 완료합니다.",
       "en": "Only results I have run and checked count as done."
     }
   ],
   "workPrinciples": [
     {
-      "ko": "문제를 먼저 정의하고 요구사항, 스펙, 계획, 구현 순서로 진행합니다.",
+      "ko": "문제를 정의한 뒤 요구사항과 실행 계획을 정하고 구현합니다.",
       "en": "I define the problem first, then move through requirements, spec, plan and build."
     },
     {
-      "ko": "근거 없는 수치는 쓰지 않고, 확인되지 않은 값은 확인되지 않았다고 적습니다.",
+      "ko": "확인 가능한 근거를 제시하고 미확인 수치는 구분합니다.",
       "en": "I do not use numbers without evidence, and I mark unverified values as unverified."
     },
     {
-      "ko": "실행해서 증명한 것만 완료로 봅니다.",
+      "ko": "기능이 정상적으로 동작하는지 확인한 후 작업을 완료합니다.",
       "en": "I treat only what I have proven by running it as done."
     }
   ],
@@ -341,7 +341,7 @@
     }
   ],
   "direction": {
-    "ko": "사업 운영 경험과 AI 활용 역량을 함께 써서, 현업이 직접 쓰고 검증할 수 있는 업무 시스템을 만드는 역할을 지향합니다.",
+    "ko": "사업 운영 경험과 AI 활용 역량을 바탕으로 현업이 직접 활용할 수 있는 업무 시스템을 만들고 개선하는 역할을 지향합니다.",
     "en": "I aim to combine business operations experience with AI skills to build work systems that business teams can use and verify themselves."
   },
   "contact": {

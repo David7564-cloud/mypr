@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { CompetencyCard } from '@shared/components/CompetencyCard';
 import { ProjectCard } from '@shared/components/ProjectCard';
 import { careerSpan, formatYm } from '@shared/content/period';
 import { useI18n } from '@shared/i18n/I18nProvider';
@@ -56,10 +57,7 @@ export function Home() {
         <h2 id="home-comp">{t('home.competencies')}</h2>
         <ul className="competency-grid">
           {profile.competencies.map((c) => (
-            <li key={c.id} className="panel">
-              <h3>{loc(c.title)}</h3>
-              <p>{loc(c.desc)}</p>
-            </li>
+            <CompetencyCard key={c.id} entry={c} />
           ))}
         </ul>
       </section>

@@ -1,0 +1,54 @@
+name: Verify and deploy V6 readability
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/v6-release.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.repository == 'David7564-cloud/mypr'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Confirm original design and demo files
+        run: git diff --exit-code ae515151a70af2245ed0f247b705e8af78967399 HEAD -- shared/design-system projects screenshots
+      - run: npm run build
+      - run: npm test
+      - run: npx playwright install --with-deps chromium
+      - name: Public browser regression tests
+        run: |
+          if [ -f "${DAVID_PORTFOLIO_DENYLIST:-$HOME/.david-portfolio/denylist.txt}" ]; then
+            npm run test:e2e
+          else
+            echo "::warning::Private denylist not available; private-list-dependent DOM scan cannot run. Other browser tests remain enabled."
+            npm run test:e2e -- --grep-invert '화면·DOM·스토리지에 금칙어·민감 패턴 없음'
+          fi
+      - run: npm run build
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

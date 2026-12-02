@@ -44,7 +44,7 @@
   },
   "impact": {
     "title": "Business Impact",
-    "subtitle": "Evidence type per project, kept apart from assumption-based ROI calculations.",
+    "subtitle": "Workplace outcomes, demo verification and illustrative estimates are presented separately.",
     "summaryTitle": "Evidence summary",
     "notMeasured": "Business results of the public rebuilds have not been measured. The figures above are self-reported workplace outcomes.",
     "evidenceTitle": "Evidence classification",
@@ -71,8 +71,8 @@
     "competencies": "Core competencies",
     "featured": "Featured projects",
     "allProjects": "See all projects",
-    "impactTitle": "Evidence summary",
-    "impactNote": "Business results have not been measured. Below is the kind of evidence per project.",
+    "impactTitle": "Outcomes and verification",
+    "impactNote": "Workplace outcomes and public demo verification are reported separately.",
     "impactLink": "Go to Business Impact",
     "aiTitle": "How I use and verify AI",
     "aiLink": "Go to AI & Technology",
@@ -130,7 +130,7 @@
     "ai": {
       "mock-llm": "AI simulation (MockLLM)",
       "rule-based": "Rule-based",
-      "none": "No runtime AI",
+      "none": "No AI calls at runtime",
       "real-llm": "Real LLM"
     },
     "usage": {
@@ -157,7 +157,7 @@
     }
   },
   "card": {
-    "problem": "Problem",
+    "problem": "Problem addressed",
     "features": "Key features",
     "role": "My role",
     "screenAlt": "{title} demo screen"
@@ -228,7 +228,7 @@
     "openDemo": "Open demo",
     "empty": "In progress.",
     "architectureHint": "This diagram describes the portfolio demo system.",
-    "noAi": "No runtime AI feature · AI was used during design and development."
+    "noAi": "No AI calls at runtime · AI was used during design and development."
   },
   "workflow": {
     "title": "AI workflow",

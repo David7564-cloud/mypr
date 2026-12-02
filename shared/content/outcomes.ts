@@ -1,5 +1,5 @@
 import type { Localized } from '@shared/registry/schema';
-export const outcomeNote: Localized = {ko:'본인 제공 업무 수치이며 공개 데모의 테스트 결과와 구분합니다. 측정 기간 및 원자료는 비공개이며 독립 검증되지 않았습니다.',en:'Self-reported workplace figures, separate from public-demo tests. Measurement periods and original records are not public or independently verified.'};
+export const outcomeNote: Localized = {ko:'실제 업무 성과는 본인 제공 수치입니다. 측정 기간과 원자료는 비공개이며 독립 검증되지 않았습니다. 공개 데모의 테스트 결과와는 별개입니다.',en:'Self-reported workplace figures, separate from public-demo tests. Measurement periods and original records are not public or independently verified.'};
 export const outcomes = [
 {id:'revenue-analytics',title:{ko:'매출 분석 자동화',en:'Revenue analysis automation'},value:'95%',detail:{ko:'일평균 60분 → 3분 (57분 절감)',en:'60 → 3 min/day (57 min saved)'},before:60,after:3},
 {id:'launch-calendar',title:{ko:'출시 캘린더',en:'Release schedule'},value:'96.7%',detail:{ko:'일평균 30분 → 1분 (29분 절감)',en:'30 → 1 min/day (29 min saved)'},before:30,after:1},
