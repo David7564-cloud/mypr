@@ -26,8 +26,11 @@ jobs:
       - name: Copy source without source repository history or workflows
         run: |
           rsync -a --exclude='.git' --exclude='.github' original-readonly/ ./
-          rm -rf original-readonly
           node integration/apply-v5.mjs .
+          diff -qr original-readonly/shared/design-system shared/design-system
+          diff -qr original-readonly/projects projects
+          diff -qr original-readonly/screenshots screenshots
+          rm -rf original-readonly
           git diff --check
       - uses: actions/setup-node@v4
         with:
