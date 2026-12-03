@@ -23,7 +23,7 @@ const show = () =>
 describe('Home', () => {
   it('제목·경력 요약 3구간·경력 기간', () => {
     show();
-    expect(screen.getByRole('heading', { level: 1 }).textContent).toBe('사업을 이해하고, AI로 업무를 혁신합니다.');
+    expect(screen.getByRole('heading', { level: 1 }).textContent).toBe('사업을 이해하고, AI로 업무를 개선합니다.');
     const summary = screen.getByTestId('career-summary');
     expect(within(summary).getAllByRole('listitem')).toHaveLength(5);
     expect(summary.textContent).toContain('2016.08');

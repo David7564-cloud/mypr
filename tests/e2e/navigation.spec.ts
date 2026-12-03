@@ -2,7 +2,7 @@ import { expect, test } from '@playwright/test';
 import { hashUrl, trackErrors } from './helpers';
 
 const MENU: [string, string][] = [
-  ['Home', '사업을 이해하고, AI로 업무를 혁신합니다.'],
+  ['Home', '사업을 이해하고, AI로 업무를 개선합니다.'],
   ['Career', 'Career'],
   ['Projects', 'Projects'],
   ['Business Impact', 'Business Impact'],
