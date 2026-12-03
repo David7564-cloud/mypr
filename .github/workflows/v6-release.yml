@@ -49,6 +49,8 @@ jobs:
       - name: Check browser test discovery
         run: npx playwright test --list
       - run: npx playwright install --with-deps chromium
+      - name: Quick project navigation and filter regression
+        run: npm run test:e2e -- tests/e2e/registry.spec.ts tests/e2e/projects-filter.spec.ts tests/e2e/unified-projects.spec.ts
       - name: Public browser regression tests
         run: npm run test:e2e -- --grep-invert '금칙어'
       - name: Required private security tests (release gate)

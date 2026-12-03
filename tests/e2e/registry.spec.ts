@@ -27,10 +27,13 @@ test('카테고리 필터와 검색', async ({ page }) => {
   const fixtureCards = page.locator('[data-testid=project-card][data-id^=fixture-]');
   await expect(cards).toHaveCount(registry.entries.length);
   await expect(fixtureCards).toHaveCount(2);
-  await page.getByRole('button', { name: '자동화' }).click();
+  const focusFilters = page.getByRole('group', { name: '업무 영역 필터', exact: true });
+  await focusFilters.getByRole('button', { name: '자동화', exact: true }).click();
   await expect(fixtureCards).toHaveCount(1);
   await expect(fixtureCards.first()).toHaveAttribute('data-id', 'fixture-beta');
-  await page.getByRole('button', { name: '전체' }).click();
+  await focusFilters.getByRole('button', { name: '전체', exact: true }).click();
+  await expect(fixtureCards).toHaveCount(2);
+  await expect(page.getByTestId('project-type-all')).toHaveAttribute('aria-pressed', 'true');
   await page.getByRole('searchbox').fill('Alpha');
   await expect(fixtureCards).toHaveCount(1);
   await expect(fixtureCards.first()).toHaveAttribute('data-id', 'fixture-alpha');
