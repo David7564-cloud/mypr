@@ -19,6 +19,7 @@ test('주 메뉴 6개로 각 페이지에 간다', async ({ page }, info) => {
   for (const [link, h1] of MENU) {
     await nav.getByRole('link', { name: link, exact: true }).click();
     await expect(page.locator('h1')).toHaveText(h1);
+    if (link === 'Home') await expect(page.locator('h1')).toHaveJSProperty('textContent', '사업을 이해하고,\nAI로 업무를 개선합니다.');
   }
   expect(errors).toEqual([]);
 });
