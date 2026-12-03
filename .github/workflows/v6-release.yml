@@ -5,7 +5,22 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/v6-release.yml'
+      - 'apps/**'
+      - 'shared/**'
+      - 'security/**'
+      - 'tests/**'
+      - 'scripts/**'
+      - 'projects/**'
+      - 'synthetic-data/**'
+      - 'screenshots/**'
+      - 'package*.json'
+      - 'vite.config.ts'
+      - 'playwright.config.ts'
   workflow_dispatch:
+  workflow_call:
+    secrets:
+      PORTFOLIO_DENYLIST:
+        required: true
 permissions:
   contents: read
   pages: write
@@ -17,6 +32,7 @@ jobs:
   build:
     if: github.repository == 'David7564-cloud/mypr'
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with:
@@ -53,6 +69,8 @@ jobs:
           npx tsx -e 'import { loadDenylist } from "./security/scanner/denylist"; if (!loadDenylist()) throw new Error("Private denylist not available");'
           npm test
           npm run test:e2e -- --grep '금칙어'
+          npm run build
+          npx tsx scripts/private-audit.ts
       - run: npm run build
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

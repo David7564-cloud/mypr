@@ -26,7 +26,7 @@ export function Home() {
         <div>
           <div className="kicker">{loc(profile.identity.kicker)}</div>
           <h1>{loc(profile.identity.headline)}</h1>
-          <p>{loc(profile.identity.summary)}</p>
+          <p><span data-public-career-field="summary">{loc(profile.identity.summary)}</span></p>
           <div className="hero-actions">
             <button type="button" className="btn" onClick={scrollToFeatured}>
               {t('home.ctaProjects')}
@@ -45,7 +45,7 @@ export function Home() {
                 <span className="period">
                   {formatYm(c.start)} ~ {c.end ? formatYm(c.end) : t('career.present')}
                 </span>
-                <b>{loc(c.title)}</b> <span className="muted">{loc(c.headline)}</span>
+                <b><span data-public-career-field={`title:${c.id}`}>{loc(c.title)}</span></b> <span className="muted">{loc(c.headline)}</span>
               </li>
             ))}
           </ol>

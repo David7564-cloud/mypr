@@ -24,7 +24,7 @@ export function Career() {
       .map((c) => (
         <div key={c.id} className="career-block">
           <h3>
-            {loc(c.title)} <span className="muted">{period(c)}</span>
+            <span data-public-career-field={`title:${c.id}`}>{loc(c.title)}</span> <span className="muted">{period(c)}</span>
           </h3>
           <ul>
             {c.items.map((x, i) => (
@@ -43,7 +43,7 @@ export function Career() {
 
       <section aria-labelledby="career-summary">
         <SectionHeading k="summary" t={t} />
-        <p>{loc(profile.identity.summary)}</p>
+        <p><span data-public-career-field="summary">{loc(profile.identity.summary)}</span></p>
         <p className="muted">{t('career.span', { years: span.years, months: span.months, asOf: formatYm(profile.updated.slice(0, 7)) })}</p>
       </section>
 
@@ -53,7 +53,7 @@ export function Career() {
           {profile.careers.map((c) => (
             <li key={c.id}>
               <span className="period">{period(c)}</span>
-              <b>{loc(c.title)}</b>
+              <b><span data-public-career-field={`title:${c.id}`}>{loc(c.title)}</span></b>
               <span className="muted">{loc(c.headline)}</span>
             </li>
           ))}
@@ -93,7 +93,7 @@ export function Career() {
         <p className="panel">{t('career.rebuildNotice')}</p>
         {profile.careers.map((c) => (
           <div key={c.id} className="career-block">
-            <h3>{t('career.relatedFor', { career: loc(c.title) })}</h3>
+            <h3><span data-public-career-field={`related:${c.id}`}>{t('career.relatedFor', { career: loc(c.title) })}</span></h3>
             <ul className="badges">
               {c.relatedProjects.map((id) => {
                 const e = find(id);
