@@ -10,7 +10,6 @@ const NAV = [
   ['/projects', 'nav.projects'],
   ['/impact', 'nav.impact'],
   ['/ai-technology', 'nav.aiTech'],
-  ['/case-studies', 'nav.caseStudies'],
   ['/about', 'nav.about'],
 ] as const;
 

@@ -7,16 +7,15 @@ const MENU: [string, string][] = [
   ['Projects', 'Projects'],
   ['Business Impact', 'Business Impact'],
   ['AI & Technology', 'AI & Technology'],
-  ['Case Studies', 'Case Studies'],
   ['About', 'About & Contact'],
 ];
 
-test('주 메뉴 7개로 각 페이지에 간다', async ({ page }, info) => {
+test('주 메뉴 6개로 각 페이지에 간다', async ({ page }, info) => {
   test.skip(info.project.name === 'mobile', '데스크톱 메뉴');
   const errors = trackErrors(page);
   await page.goto(hashUrl('/'));
   const nav = page.getByRole('navigation', { name: '주 메뉴' });
-  await expect(nav.getByRole('link')).toHaveCount(7);
+  await expect(nav.getByRole('link')).toHaveCount(6);
   for (const [link, h1] of MENU) {
     await nav.getByRole('link', { name: link, exact: true }).click();
     await expect(page.locator('h1')).toHaveText(h1);
@@ -25,7 +24,6 @@ test('주 메뉴 7개로 각 페이지에 간다', async ({ page }, info) => {
 });
 
 for (const [from, to] of [
-  ['/demo', '/projects/demos'],
   ['/ai-automation', '/ai-technology/automation'],
   ['/skills', '/ai-technology/skills'],
   ['/architecture', '/ai-technology/architecture'],

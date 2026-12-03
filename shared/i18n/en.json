@@ -48,7 +48,8 @@
     "summaryTitle": "Evidence summary",
     "notMeasured": "Business results of the public rebuilds have not been measured. The figures above are self-reported workplace outcomes.",
     "evidenceTitle": "Evidence classification",
-    "tableCaption": "Implementation status and evidence per project"
+    "tableCaption": "Implementation and outcome evidence by project",
+    "qualityLink": "View technical verification and test records"
   },
   "common": {
     "breadcrumb": "Breadcrumb",
@@ -71,7 +72,7 @@
     "competencies": "Core competencies",
     "featured": "Featured projects",
     "allProjects": "See all projects",
-    "impactTitle": "Outcomes and verification",
+    "impactTitle": "Explore outcome evidence",
     "impactNote": "Workplace outcomes and public demo verification are reported separately.",
     "impactLink": "Go to Business Impact",
     "aiTitle": "How I use and verify AI",
@@ -96,18 +97,22 @@
       "direction": "Professional Direction"
     },
     "span": "{years} yr {months} mo in total · as of {asOf}",
-    "present": "Present"
+    "present": "Present",
+    "directionLink": "See work philosophy and career interests"
   },
   "projects": {
     "title": "Projects",
-    "subtitle": "Browse demos and case studies by focus area, type or technology.",
+    "subtitle": "Browse runnable demos and work-improvement case studies in one place by type, focus area or technology.",
     "searchPlaceholder": "Search projects or tech",
     "searchLabel": "Search",
     "resultCount": "{count} projects",
     "filterLabel": "Category filter",
     "typeLabel": "Type",
     "stackLabel": "Technology",
-    "focusLabel": "Focus area filter"
+    "focusLabel": "Focus area filter",
+    "typeGroup": "Project type selection",
+    "allTypes": "All projects",
+    "caseTypes": "Case Studies"
   },
   "focus": {
     "business": "Business",
@@ -324,7 +329,8 @@
       "test-automation": "Test automation",
       "ops-design": "Service operations design",
       "security": "Security & data protection"
-    }
+    },
+    "impactLink": "View workplace outcomes"
   },
   "skills": {
     "title": "Skills",

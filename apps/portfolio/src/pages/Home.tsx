@@ -4,7 +4,6 @@ import { ProjectCard } from '@shared/components/ProjectCard';
 import { careerSpan, formatYm } from '@shared/content/period';
 import { useI18n } from '@shared/i18n/I18nProvider';
 import type { RegistryEntry } from '@shared/registry/aggregate';
-import { evidenceCounts } from '@shared/registry/status';
 import { profile } from '../profile';
 import { registry } from '../registry';
 import { OutcomeCards } from '@shared/components/OutcomeCards';
@@ -77,13 +76,6 @@ export function Home() {
       <section aria-labelledby="home-impact" className="spaced">
         <h2 id="home-impact">{t('home.impactTitle')}</h2>
         <p className="muted">{t('home.impactNote')}</p>
-        <ul className="evidence-counts">
-          {evidenceCounts(registry.entries).map((c) => (
-            <li key={c.type}>
-              {t(`status.evidence.${c.type}`)} <b>{c.count}</b>
-            </li>
-          ))}
-        </ul>
         <Link to="/impact">{t('home.impactLink')} →</Link>
       </section>
 

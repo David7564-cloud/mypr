@@ -20,11 +20,11 @@ const show = () =>
   );
 
 describe('Career', () => {
-  it('8개 섹션 제목 순서', () => {
+  it('6개 경력 중심 섹션 제목 순서', () => {
     show();
     expect(screen.getAllByRole('heading', { level: 2 }).map((h) => h.textContent)).toEqual([
       'Career Summary', 'Career Timeline', 'Business Experience', 'AX Transformation Experience',
-      'Cross-functional Collaboration', 'Core Responsibilities', 'Related Projects', 'Professional Direction',
+      'Cross-functional Collaboration', 'Related Projects',
     ]);
   });
   it('타임라인은 최근순 3구간, AX 는 현재', () => {

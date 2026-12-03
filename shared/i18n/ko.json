@@ -48,7 +48,8 @@
     "summaryTitle": "성과 근거 요약",
     "notMeasured": "공개 데모의 사업 효과는 별도로 측정하지 않았습니다. 위 업무 성과는 본인이 제공한 수치입니다.",
     "evidenceTitle": "근거 분류",
-    "tableCaption": "프로젝트별 구현 상태와 근거"
+    "tableCaption": "프로젝트별 구현 상태와 성과 근거",
+    "qualityLink": "기술 검증 및 테스트 기록 보기"
   },
   "common": {
     "breadcrumb": "현재 위치",
@@ -71,7 +72,7 @@
     "competencies": "핵심 역량",
     "featured": "대표 프로젝트",
     "allProjects": "전체 프로젝트 보기",
-    "impactTitle": "성과 및 검증 근거",
+    "impactTitle": "성과 근거 자세히 보기",
     "impactNote": "실제 업무 성과와 공개 데모의 검증 결과를 구분해 소개합니다.",
     "impactLink": "Business Impact 보기",
     "aiTitle": "AI 활용·검증 원칙",
@@ -96,18 +97,22 @@
       "direction": "Professional Direction"
     },
     "span": "총 {years}년 {months}개월 · {asOf} 기준",
-    "present": "현재"
+    "present": "현재",
+    "directionLink": "업무 철학 및 관심 직무 보기"
   },
   "projects": {
     "title": "Projects",
-    "subtitle": "업무 영역, 프로젝트 유형, 기술별로 데모와 사례를 살펴볼 수 있습니다.",
+    "subtitle": "구현한 데모와 업무 개선 사례를 한곳에서 확인할 수 있습니다. 유형·업무 영역·기술별로 살펴보세요.",
     "searchPlaceholder": "프로젝트·기술 검색",
     "searchLabel": "검색",
     "resultCount": "{count}개 프로젝트",
     "filterLabel": "카테고리 필터",
     "typeLabel": "유형",
     "stackLabel": "기술",
-    "focusLabel": "업무 영역 필터"
+    "focusLabel": "업무 영역 필터",
+    "typeGroup": "프로젝트 유형 선택",
+    "allTypes": "전체 프로젝트",
+    "caseTypes": "Case Studies"
   },
   "focus": {
     "business": "사업",
@@ -324,7 +329,8 @@
       "test-automation": "테스트 자동화",
       "ops-design": "서비스 운영 설계",
       "security": "정보보안·데이터 보호"
-    }
+    },
+    "impactLink": "실제 업무 개선 성과 보기"
   },
   "skills": {
     "title": "Skills",

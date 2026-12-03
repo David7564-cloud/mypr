@@ -3,7 +3,6 @@ import { EmptyState } from '@shared/components/StatusViews';
 import { useI18n } from '@shared/i18n/I18nProvider';
 import { CAPABILITIES } from '@shared/registry/constants';
 import { registry } from '../../registry';
-import { outcomes, outcomeNote } from '@shared/content/outcomes';
 import '../pages.css';
 
 export function AutomationPanel() {
@@ -13,7 +12,7 @@ export function AutomationPanel() {
     <section aria-labelledby="ai-panel-h">
       <h2 id="ai-panel-h">{t('automation.title')}</h2>
       <p className="muted">{t('automation.subtitle')}</p>
-      <p className="panel" style={{padding:'var(--space-4)'}}><strong>{loc(outcomes[3].detail)}</strong><br/><span className="muted">{loc(outcomeNote)}</span></p>
+      <p><Link to="/impact">{t('automation.impactLink')} →</Link></p>
       {entries.length === 0 ? (
         <EmptyState title={t('automation.empty')} />
       ) : (

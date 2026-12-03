@@ -1,5 +1,4 @@
 import { Link } from 'react-router-dom';
-import { CompetencyCard } from '@shared/components/CompetencyCard';
 import type { Career as CareerItem } from '@shared/content/schema';
 import { careerSpan, formatYm } from '@shared/content/period';
 import { useI18n } from '@shared/i18n/I18nProvider';
@@ -7,7 +6,7 @@ import { profile } from '../profile';
 import { registry } from '../registry';
 import './pages.css';
 
-type SectionKey = 'summary' | 'timeline' | 'business' | 'ax' | 'collaboration' | 'responsibilities' | 'related' | 'direction';
+type SectionKey = 'summary' | 'timeline' | 'business' | 'ax' | 'collaboration' | 'related';
 
 function SectionHeading({ k, t }: { k: SectionKey; t: (key: string) => string }) {
   return <h2 id={`career-${k}`}>{t(`career.sections.${k}`)}</h2>;
@@ -79,15 +78,6 @@ export function Career() {
         </ul>
       </section>
 
-      <section aria-labelledby="career-responsibilities">
-        <SectionHeading k="responsibilities" t={t} />
-        <ul className="competency-grid">
-          {profile.competencies.map((c) => (
-            <CompetencyCard key={c.id} entry={c} />
-          ))}
-        </ul>
-      </section>
-
       <section aria-labelledby="career-related">
         <SectionHeading k="related" t={t} />
         <p className="panel">{t('career.rebuildNotice')}</p>
@@ -110,10 +100,7 @@ export function Career() {
         ))}
       </section>
 
-      <section aria-labelledby="career-direction">
-        <SectionHeading k="direction" t={t} />
-        <p>{loc(profile.direction)}</p>
-      </section>
+      <p className="spaced"><Link to="/about">{t('career.directionLink')} →</Link></p>
     </div>
   );
 }
