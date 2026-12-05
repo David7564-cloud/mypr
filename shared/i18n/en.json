@@ -63,7 +63,8 @@
     "disclaimer": "All demo data is synthetically generated and unrelated to any real company information or results.",
     "skipToContent": "Skip to content",
     "copyright": "© David · AI Portfolio",
-    "aiSimulated": "AI simulation"
+    "aiSimulated": "AI simulation",
+    "pdfDownload": "Download portfolio PDF"
   },
   "home": {
     "ctaProjects": "Featured projects",

@@ -63,7 +63,8 @@
     "disclaimer": "모든 데모 데이터는 가상으로 생성되었으며 실제 회사 정보·실적과 무관합니다.",
     "skipToContent": "본문으로 건너뛰기",
     "copyright": "© David · AI Portfolio",
-    "aiSimulated": "AI 시뮬레이션"
+    "aiSimulated": "AI 시뮬레이션",
+    "pdfDownload": "포트폴리오 PDF 다운로드"
   },
   "home": {
     "ctaProjects": "대표 프로젝트",

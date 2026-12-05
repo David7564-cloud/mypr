@@ -53,6 +53,8 @@ jobs:
         run: npm run test:e2e -- tests/e2e/registry.spec.ts tests/e2e/projects-filter.spec.ts tests/e2e/unified-projects.spec.ts
       - name: Public browser regression tests
         run: npm run test:e2e -- --grep-invert '금칙어'
+      - name: Install PDF validation utilities
+        run: sudo apt-get update -qq && sudo apt-get install -y poppler-utils
       - name: Required private security tests (release gate)
         env:
           PORTFOLIO_DENYLIST_SECRET: ${{ secrets.PORTFOLIO_DENYLIST }}
@@ -73,7 +75,9 @@ jobs:
           npm run test:e2e -- --grep '금칙어'
           npm run build
           npx tsx scripts/private-audit.ts
-      - run: npm run build
+          npx tsx scripts/generate-portfolio-pdf.ts
+      # PDFs are generated only after the production build and private checks.
+      # Do not rebuild here: it would remove the PDF files.
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

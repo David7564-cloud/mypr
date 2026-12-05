@@ -7,6 +7,7 @@ import type { RegistryEntry } from '@shared/registry/aggregate';
 import { profile } from '../profile';
 import { registry } from '../registry';
 import { OutcomeCards } from '@shared/components/OutcomeCards';
+import { PortfolioPdfLink } from '@shared/components/PortfolioPdfLink';
 import './pages.css';
 
 export function Home() {
@@ -33,6 +34,7 @@ export function Home() {
             <Link className="btn btn-ghost" to="/career">
               {t('home.ctaCareer')}
             </Link>
+            <PortfolioPdfLink />
           </div>
         </div>
         <aside className="panel career-summary" data-testid="career-summary" aria-labelledby="career-summary-h">
