@@ -79,6 +79,33 @@ jobs:
       # PDFs are generated only after the production build and private checks.
       # Do not rebuild here: it would remove the PDF files.
       - uses: actions/configure-pages@v5
+      - name: Redirect mypr visitors to PR
+        run: |
+          cat > dist/index.html <<'HTML'
+          <!doctype html>
+          <html lang="ko">
+            <head>
+              <meta charset="utf-8">
+              <meta name="viewport" content="width=device-width, initial-scale=1">
+              <title>포트폴리오 주소 변경</title>
+              <noscript>
+                <meta http-equiv="refresh" content="0;url=https://david7564-cloud.github.io/PR/">
+              </noscript>
+              <script>
+                const destination = new URL('https://david7564-cloud.github.io/PR/');
+                destination.search = window.location.search;
+                const route = window.location.hash;
+                if (route.startsWith('#/') && route !== '#/') {
+                  destination.hash = route;
+                }
+                window.location.replace(destination.href);
+              </script>
+            </head>
+            <body>
+              <p><a href="https://david7564-cloud.github.io/PR/">새 포트폴리오로 이동</a></p>
+            </body>
+          </html>
+          HTML
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
