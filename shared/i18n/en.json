@@ -46,7 +46,7 @@
     "title": "Business Impact",
     "subtitle": "Workplace outcomes, demo verification and illustrative estimates are presented separately.",
     "summaryTitle": "Evidence summary",
-    "notMeasured": "Business results of the public rebuilds have not been measured. The figures above are self-reported workplace outcomes.",
+    "notMeasured": "Source: self-reported figures (not independently verified). Business impact of the public demos was not measured.",
     "evidenceTitle": "Evidence classification",
     "tableCaption": "Implementation and outcome evidence by project",
     "qualityLink": "View technical verification and test records"
@@ -74,7 +74,6 @@
     "featured": "Featured projects",
     "allProjects": "See all projects",
     "impactTitle": "Explore outcome evidence",
-    "impactNote": "Workplace outcomes and public demo verification are reported separately.",
     "impactLink": "Go to Business Impact",
     "aiTitle": "How I use and verify AI",
     "aiLink": "Go to AI & Technology",

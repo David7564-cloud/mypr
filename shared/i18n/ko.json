@@ -46,7 +46,7 @@
     "title": "Business Impact",
     "subtitle": "실제 업무 성과, 데모 검증 결과, 가정에 따른 예상 효과를 구분해 소개합니다.",
     "summaryTitle": "성과 근거 요약",
-    "notMeasured": "공개 데모의 사업 효과는 별도로 측정하지 않았습니다. 위 업무 성과는 본인이 제공한 수치입니다.",
+    "notMeasured": "출처: 본인 제공 수치(외부 검증 없음). 공개 데모의 사업 효과는 별도로 측정하지 않았습니다.",
     "evidenceTitle": "근거 분류",
     "tableCaption": "프로젝트별 구현 상태와 성과 근거",
     "qualityLink": "기술 검증 및 테스트 기록 보기"
@@ -74,7 +74,6 @@
     "featured": "대표 프로젝트",
     "allProjects": "전체 프로젝트 보기",
     "impactTitle": "성과 근거 자세히 보기",
-    "impactNote": "실제 업무 성과와 공개 데모의 검증 결과를 구분해 소개합니다.",
     "impactLink": "Business Impact 보기",
     "aiTitle": "AI 활용·검증 원칙",
     "aiLink": "AI & Technology 보기",
